@@ -18,6 +18,19 @@ gitShallowHosts:
   - gitlab.com
   - bitbucket.org
 overrides:
+  # 只用于在 fork 里试跑 0.1.0-rc.1：平台包之间的依赖也指到本地安装包，候选版还没上 npm。
+  '@aiao/code-editor': file:vendor/aiao-0.1.0-rc.1/aiao-code-editor-0.1.0-rc.1.tgz
+  '@aiao/code-editor-angular': file:vendor/aiao-0.1.0-rc.1/aiao-code-editor-angular-0.1.0-rc.1.tgz
+  '@aiao/orbit': file:vendor/aiao-0.1.0-rc.1/aiao-orbit-0.1.0-rc.1.tgz
+  '@aiao/rx': file:vendor/aiao-0.1.0-rc.1/aiao-rx-0.1.0-rc.1.tgz
+  '@aiao/rx-adapter-encrypted': file:vendor/aiao-0.1.0-rc.1/aiao-rx-adapter-encrypted-0.1.0-rc.1.tgz
+  '@aiao/rx-adapter-sqlite-core': file:vendor/aiao-0.1.0-rc.1/aiao-rx-adapter-sqlite-core-0.1.0-rc.1.tgz
+  '@aiao/rx-adapter-sqlite-wasm': file:vendor/aiao-0.1.0-rc.1/aiao-rx-adapter-sqlite-wasm-0.1.0-rc.1.tgz
+  '@aiao/rx-angular': file:vendor/aiao-0.1.0-rc.1/aiao-rx-angular-0.1.0-rc.1.tgz
+  '@aiao/rx-client-generator': file:vendor/aiao-0.1.0-rc.1/aiao-rx-client-generator-0.1.0-rc.1.tgz
+  '@aiao/rx-devtools': file:vendor/aiao-0.1.0-rc.1/aiao-rx-devtools-0.1.0-rc.1.tgz
+  '@aiao/rx-plugin-graph': file:vendor/aiao-0.1.0-rc.1/aiao-rx-plugin-graph-0.1.0-rc.1.tgz
+  '@aiao/utils': file:vendor/aiao-0.1.0-rc.1/aiao-utils-0.1.0-rc.1.tgz
   '@babel/core@7': ^7.29.7
   brace-expansion@5: ^5.0.12
   dompurify@3: ^3.4.16
